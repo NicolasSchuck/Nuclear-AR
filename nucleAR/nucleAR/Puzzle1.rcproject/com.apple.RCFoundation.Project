@@ -31,6 +31,160 @@
                                     {
                                       "configurationBox" : {
                                         "configuration" : {
+                                          "targetScene" : "5331AE39-FBEF-4CD5-990F-628521A90122"
+                                        },
+                                        "name" : {
+                                          "type" : "changeScene"
+                                        }
+                                      },
+                                      "identifier" : "AD99DB4B-6F1C-43F1-85B7-44C4525E0C31",
+                                      "isEnabled" : true
+                                    }
+                                  ],
+                                  "__version" : 1
+                                }
+                              ],
+                              "identifier" : "E4C8525C-E5EF-4A7F-99FA-8E02C54A6707",
+                              "isEnabled" : true
+                            }
+                          ],
+                          "__version" : 1
+                        }
+                      ],
+                      "color" : [
+                        0.21568627655506134,
+                        0.72549021244049072,
+                        0.80000001192092896,
+                        1
+                      ],
+                      "identifier" : "272A12FB-E0CB-48EA-A269-24FAB9D31DCC",
+                      "isEnabled" : true,
+                      "isLooping" : false,
+                      "isModal" : false,
+                      "name" : "p",
+                      "triggers" : [
+                        {
+                          "__content" : [
+                            {
+                              "configurationBox" : {
+                                "configuration" : {
+                                  "userIdentifier" : "puzzle1Notification"
+                                },
+                                "name" : "custom"
+                              },
+                              "identifier" : "71148BE9-E513-4041-9B8A-FF986A1A0D63",
+                              "isEnabled" : true
+                            }
+                          ],
+                          "__version" : 1
+                        }
+                      ]
+                    }
+                  ],
+                  "__version" : 3
+                }
+              ],
+              "gravity" : [
+                0,
+                -9.8000001907348633,
+                0
+              ],
+              "identifier" : "F9610871-0955-494F-A5C3-51D1A281BAB3",
+              "material" : "concrete",
+              "overrides" : {
+                "children" : {
+                  "4A213441-135C-450E-8EF8-1A4EAB267C1D" : null,
+                  "5ED83E41-8734-4622-AA16-CFAB4521CAC8" : null,
+                  "7CDECFFD-2ED4-47C8-82EA-CE12904AE2F6" : null,
+                  "7F5F1ADC-E5E4-4EF5-A5B5-FC43B071FFA5" : null,
+                  "445EBB35-87AD-491D-BEED-E0735BD76AE7" : null,
+                  "632E476F-1E55-4E30-9723-1C51DD2E8B89" : null,
+                  "B91C7CA3-4AB1-4253-9A84-07383168A8A8" : null
+                },
+                "factory" : null,
+                "runtimeAttributes" : [
+                  [
+                    "isAccessibilityEnabled",
+                    {
+                      "typeName" : "Bool",
+                      "value" : false
+                    }
+                  ]
+                ]
+              },
+              "physicsMode" : "grid",
+              "title" : "p1",
+              "viewTransform" : {
+                "cameraTransform" : [
+                  0.99999302625656128,
+                  -1.8626449715952731e-08,
+                  -0.0037190762814134359,
+                  0,
+                  -0.001091464189812541,
+                  0.9559628963470459,
+                  -0.29348531365394592,
+                  0,
+                  0.0035552897024899721,
+                  0.29348725080490112,
+                  0.95595633983612061,
+                  0,
+                  -0.099197052419185638,
+                  2.3368740081787109,
+                  5.3623480796813965,
+                  1
+                ],
+                "sceneTransform" : [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.99999994039535522,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.99999994039535522,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            }
+          ],
+          "__version" : 5
+        },
+        {
+          "__content" : [
+            {
+              "arAnchorSpecification" : {
+                "alignment" : "horizontal",
+                "name" : "surface"
+              },
+              "behaviors" : [
+                {
+                  "__content" : [
+                    {
+                      "accessibility" : {
+                        "__content" : [
+                          {
+                            "isEnabled" : false
+                          }
+                        ],
+                        "__version" : 1
+                      },
+                      "actionGroups" : [
+                        {
+                          "__content" : [
+                            {
+                              "configurations" : [
+                                {
+                                  "__content" : [
+                                    {
+                                      "configurationBox" : {
+                                        "configuration" : {
                                           "axis" : [
                                             0,
                                             0,
@@ -40,7 +194,7 @@
                                           "duration" : 1,
                                           "iterations" : 1,
                                           "target" : [
-                                            "5B5F445B-F705-4919-8E6F-80FA166E8B5B"
+                                            "5186B96A-C4E3-497C-97F6-FF311DE5776F"
                                           ]
                                         },
                                         "name" : {
@@ -79,7 +233,7 @@
                                           "moveEase" : "easeOut",
                                           "respectPhysics" : false,
                                           "target" : [
-                                            "5B5F445B-F705-4919-8E6F-80FA166E8B5B"
+                                            "5186B96A-C4E3-497C-97F6-FF311DE5776F"
                                           ]
                                         },
                                         "name" : {
@@ -146,7 +300,7 @@
                               "configurationBox" : {
                                 "configuration" : {
                                   "target" : [
-                                    "5B5F445B-F705-4919-8E6F-80FA166E8B5B"
+                                    "5186B96A-C4E3-497C-97F6-FF311DE5776F"
                                   ]
                                 },
                                 "name" : "tapTarget"
@@ -214,7 +368,7 @@
                 -9.8000001907348633,
                 0
               ],
-              "identifier" : "F9610871-0955-494F-A5C3-51D1A281BAB3",
+              "identifier" : "5331AE39-FBEF-4CD5-990F-628521A90122",
               "material" : "concrete",
               "overrides" : {
                 "children" : {
@@ -254,7 +408,7 @@
                           "RuntimeIdentifier",
                           {
                             "typeName" : "UUID",
-                            "value" : "17AEA146-4937-40D2-985F-52B3BEEC4B88"
+                            "value" : "D81EEA92-20E3-4296-A5E4-EE7EC4B6DAB4"
                           }
                         ]
                       ]
@@ -311,7 +465,7 @@
                                 "RuntimeIdentifier",
                                 {
                                   "typeName" : "UUID",
-                                  "value" : "317030F1-D270-4DAD-A1AA-506C5A5F78D4"
+                                  "value" : "648BE8EB-B9F1-46E5-8787-227A4A3AC7D0"
                                 }
                               ]
                             ]
@@ -325,7 +479,7 @@
                                 "RuntimeIdentifier",
                                 {
                                   "typeName" : "UUID",
-                                  "value" : "7548F800-2FCD-4F3E-A18A-8809E2E03FB8"
+                                  "value" : "B3BF6582-36D0-4A64-A1D1-039F02CCF615"
                                 }
                               ]
                             ]
@@ -339,7 +493,7 @@
                                 "RuntimeIdentifier",
                                 {
                                   "typeName" : "UUID",
-                                  "value" : "E21B1DCB-B77E-4569-AF41-44CB580EF7A4"
+                                  "value" : "FD57E4B0-26A7-49B1-92FE-382C08F4F4F5"
                                 }
                               ]
                             ]
@@ -355,7 +509,7 @@
                           "RuntimeIdentifier",
                           {
                             "typeName" : "UUID",
-                            "value" : "5B5F445B-F705-4919-8E6F-80FA166E8B5B"
+                            "value" : "5186B96A-C4E3-497C-97F6-FF311DE5776F"
                           }
                         ]
                       ]
@@ -396,7 +550,7 @@
                 ]
               },
               "physicsMode" : "grid",
-              "title" : "p1",
+              "title" : "p1.2 1",
               "viewTransform" : {
                 "cameraTransform" : [
                   0.99999302625656128,
@@ -108636,6 +108790,37 @@
                             }
                           ],
                           "__version" : 1
+                        },
+                        {
+                          "__content" : [
+                            {
+                              "configurations" : [
+                                {
+                                  "__content" : [
+                                    {
+                                      "configurationBox" : {
+                                        "configuration" : {
+                                          "target" : [
+                                            "6DE4FF3A-60AF-4F1C-AD8B-35025312956B"
+                                          ],
+                                          "userIdentifier" : "Time4Tappy"
+                                        },
+                                        "name" : {
+                                          "type" : "custom"
+                                        }
+                                      },
+                                      "identifier" : "48BE6513-CB60-4212-B768-0B0AEFD3C398",
+                                      "isEnabled" : true
+                                    }
+                                  ],
+                                  "__version" : 1
+                                }
+                              ],
+                              "identifier" : "0FBE01D4-4944-4266-8A90-A0258D6E1622",
+                              "isEnabled" : true
+                            }
+                          ],
+                          "__version" : 1
                         }
                       ],
                       "color" : [
@@ -108722,7 +108907,7 @@
                           "text",
                           {
                             "typeName" : "String",
-                            "value" : "Great work! Time is still ticking, in order to find the hidden artifact in the room choose the isotope that can help us with carbon dating."
+                            "value" : "Radioactive elements have been taken out of the reactor! Help neutrallize the room and select the stable elements. Choose incorrectly and time will be deducted."
                           }
                         ],
                         [
@@ -109337,20 +109522,20 @@
               "viewTransform" : {
                 "cameraTransform" : [
                   0.99738800525665283,
-                  -2.9802322387695312e-08,
+                  -3.9115548133850098e-08,
                   0.072229854762554169,
                   0,
-                  0.040939509868621826,
-                  0.82385921478271484,
-                  -0.56531393527984619,
+                  0.040939498692750931,
+                  0.82385939359664917,
+                  -0.56531381607055664,
                   0,
-                  -0.059507209807634354,
-                  0.56679433584213257,
-                  0.82170730829238892,
+                  -0.059507213532924652,
+                  0.56679427623748779,
+                  0.82170736789703369,
                   0,
-                  -0.3856712281703949,
-                  4.1336917877197266,
-                  5.2897319793701172,
+                  0.035489499568939209,
+                  4.5844745635986328,
+                  5.1617069244384766,
                   1
                 ],
                 "sceneTransform" : [
